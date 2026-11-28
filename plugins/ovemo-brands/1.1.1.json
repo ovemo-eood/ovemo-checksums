@@ -1,0 +1,30 @@
+{
+   "files" : {
+      "assets/.htaccess" : "b7b1aed5004a2099e3e3549b0f41d50854844951f38098c4c220dce52e578108",
+      "assets/examples/cairox.webp" : "d2f3906ce4061533c7f19b41227e39a0be3b5b0139e73bee380a784ddc65f5f3",
+      "assets/examples/carrier.webp" : "2a6bbc9e045bf44cf6551e6e802849cdce34d7a7acd2f73e3594309824ff85fd",
+      "assets/examples/fujitsu-general.webp" : "21d7e2b579f864deedd751938fddf204fe341e875fc467aaea57c6b92f48fb15",
+      "assets/examples/gree.webp" : "019567f8e480087bad910c36480521b44a080af24c87a9df1aa93d57c7a422d5",
+      "assets/examples/honeywell.webp" : "ff26e8cc53742b17a8e1c1257f13f30fd2b73e9135189d7e35755e67490fae44",
+      "assets/examples/index.php" : "bd48c24ce4500e60d2524571756787283f0d3fbfa50b116331309c09773f0cd1",
+      "assets/examples/kan-therm.png" : "7723eeefe9846be74487ee92dceeab3d1de5c864f705d697354da6df0e80f0bc",
+      "assets/examples/toshiba.webp" : "8118a9a2954569906754aa2790826ca0bd10b752f2fb93e0a8e6f679f831f2a2",
+      "assets/examples/viega.webp" : "4f089fd84967fbde5aac495418e7d58333ddd97988dedc3cf57e7b5376759430",
+      "assets/examples/viessmann.webp" : "5245f57b520675dcf74be10d44135cdcbff3b6f86094385dde5d0cd323cb8d87",
+      "assets/index.php" : "bd48c24ce4500e60d2524571756787283f0d3fbfa50b116331309c09773f0cd1",
+      "assets/js/brands-admin.js" : "cecdf83f88ad7ca505818c74c1dbc6ab6c99af5f7c823760e1d3cf31419e865c",
+      "assets/js/brands-preview.js" : "255b3d5ba7cbe95525511fc0a410e2bdb47e2ddb0bf59919f49e8aac7080442c",
+      "assets/js/index.php" : "bd48c24ce4500e60d2524571756787283f0d3fbfa50b116331309c09773f0cd1",
+      "includes/.htaccess" : "9aee96d9eb52ad90f5ff21ee05a979eb1889ee864671d46ba9f86cd68822e2a1",
+      "includes/class-ovemo-brands-admin.php" : "5a1cc4660317151144124e20eefd95c927ef649a2a9be4485c6fd0c89763a39e",
+      "includes/class-ovemo-brands-front.php" : "56403cfdce80b22989940bddf25dc3d080316637937edd4b77600c3e36a0554c",
+      "includes/class-ovemo-brands.php" : "2fcadf3449252bccb8135ab7c3f8931d1648af518434db32a50ff6254193b5bd",
+      "includes/index.php" : "bd48c24ce4500e60d2524571756787283f0d3fbfa50b116331309c09773f0cd1",
+      "index.php" : "bd48c24ce4500e60d2524571756787283f0d3fbfa50b116331309c09773f0cd1",
+      "languages/.htaccess" : "9aee96d9eb52ad90f5ff21ee05a979eb1889ee864671d46ba9f86cd68822e2a1",
+      "languages/index.php" : "bd48c24ce4500e60d2524571756787283f0d3fbfa50b116331309c09773f0cd1",
+      "languages/ovemo-brands-bg_BG.mo" : "5717777575201b1d1c2d823b446ef047eb5effa22851a8620ff0a5e8e12ea420",
+      "ovemo-brands.php" : "ef98528ac42322a77cdd98184e7796b64ff8c1969be74c03bb3652102c69bbd8"
+   },
+   "version" : "1.1.1"
+}
