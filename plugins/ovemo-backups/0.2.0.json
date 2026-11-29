@@ -1,0 +1,22 @@
+{
+   "files" : {
+      "includes/.htaccess" : "9aee96d9eb52ad90f5ff21ee05a979eb1889ee864671d46ba9f86cd68822e2a1",
+      "includes/class-ovemo-backups-admin.php" : "3bd0ed604eb9e993484e3f9c1d52331d108e441eb2e1803412c69926df2af278",
+      "includes/class-ovemo-backups-check.php" : "2d907c84b332ef9d57c652cde720f23617a2f486dacf0232d8801a6baed88872",
+      "includes/class-ovemo-backups-copies.php" : "a0a4fcf0bc353d3ce53db4d9488a6063f07bfd21c7d2ab3bfa29b359a9902bdd",
+      "includes/class-ovemo-backups-dump.php" : "651a5a6b35a73e65d2b4a9810a527c43cfb493283e904a6de1872344de52dc9b",
+      "includes/class-ovemo-backups-restore.php" : "431dbb321513df956f7acb7b22bd95984cb766809c6d75472376474c1df7e808",
+      "includes/class-ovemo-backups-signals.php" : "84d32d7666320bc306cdfd5cb6e9a63df2859da0a47ea3074fcb681c7a6df8ee",
+      "includes/class-ovemo-backups-space.php" : "9e0097ad7deb3f7591e99424c4ab8964936bad6310a8a2a0e33cdaf99571acc2",
+      "includes/class-ovemo-backups-store.php" : "336d14c116586150c8ae5334e421e1582aecbf4c8141be84babeed7702e64545",
+      "includes/class-ovemo-backups-update.php" : "2a254dea938a925be83029a50264acb0e12c461f405ef42ad479be3232c18e57",
+      "includes/class-ovemo-backups.php" : "43c69eec18cba9450af297a8eb8a2534b27a5fd7c634977524303dd546ca80cf",
+      "includes/index.php" : "bd48c24ce4500e60d2524571756787283f0d3fbfa50b116331309c09773f0cd1",
+      "index.php" : "bd48c24ce4500e60d2524571756787283f0d3fbfa50b116331309c09773f0cd1",
+      "languages/.htaccess" : "9aee96d9eb52ad90f5ff21ee05a979eb1889ee864671d46ba9f86cd68822e2a1",
+      "languages/index.php" : "bd48c24ce4500e60d2524571756787283f0d3fbfa50b116331309c09773f0cd1",
+      "languages/ovemo-backups-bg_BG.mo" : "079be9c18e16ff0197a75e8ea61ebb4cae6a5202de15508370556c3f9ab6e91b",
+      "ovemo-backups.php" : "6dfe5ee3f3c2ef781a3e82ad020d1581abc3a0cf6a8c85235b098f8b6bc1d4e8"
+   },
+   "version" : "0.2.0"
+}
