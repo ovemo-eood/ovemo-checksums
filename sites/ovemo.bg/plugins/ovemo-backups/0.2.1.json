@@ -1,0 +1,24 @@
+{
+   "files" : {
+      "includes/.htaccess" : "9aee96d9eb52ad90f5ff21ee05a979eb1889ee864671d46ba9f86cd68822e2a1",
+      "includes/class-ovemo-backups-admin.php" : "3fa71769a824bc9af621bee8cb45a2006fecc8d90a332f06b6c2a73e0caa5311",
+      "includes/class-ovemo-backups-dashboard.php" : "6c5071db8ab39c6b9acd34224baf440e6eba1cb7e542461faf56a5ea9df23ea1",
+      "includes/class-ovemo-backups-letters.php" : "0c9aa16b6923d82a9596e7ca67a061000a2457dbfd75be1262cb4be2e05b6724",
+      "includes/class-ovemo-backups-own.php" : "7af0ffd323426d2b65048db150db90cef4c0a0a928c627db115ea898444342e7",
+      "includes/class-ovemo-backups-remote.php" : "8da85ef143b18dffa97d068b89a1310edf1ae75ab8f49ecaf91c991ff1850e70",
+      "includes/class-ovemo-backups-restore-admin.php" : "d1faf15233d81eae909afdef8e1c8e7ed4dc2f1a65e7884bd626e85561ed34f0",
+      "includes/class-ovemo-backups-restore.php" : "7de7123394b211f75c5ee08feb8e046589c5e4ed634ad975e6a7ba1fdef0f4e7",
+      "includes/class-ovemo-backups-settings.php" : "f855c16b5764719b0e6abbdfa3e1a14ef45345da84719d67468a7261b367b781",
+      "includes/class-ovemo-backups-signals.php" : "a7f483edf5537392aad0be61afca49bf0ad9520f515c25359dc7b579b2a547cc",
+      "includes/class-ovemo-backups-space.php" : "0001aa0511fb9767936f879d35a3f77112d8945fbb73cf1e858cc3ae885f4ead",
+      "includes/class-ovemo-backups-store.php" : "e540ed15f3246ae9144346b7ebde04a4684c18b6ffee095863cd68237acf7b90",
+      "includes/class-ovemo-backups.php" : "7b667379693083f4a70d4458968e6201bf8e136295f857a9e6c1b95fad4ea9c7",
+      "includes/index.php" : "bd48c24ce4500e60d2524571756787283f0d3fbfa50b116331309c09773f0cd1",
+      "index.php" : "bd48c24ce4500e60d2524571756787283f0d3fbfa50b116331309c09773f0cd1",
+      "languages/.htaccess" : "9aee96d9eb52ad90f5ff21ee05a979eb1889ee864671d46ba9f86cd68822e2a1",
+      "languages/index.php" : "bd48c24ce4500e60d2524571756787283f0d3fbfa50b116331309c09773f0cd1",
+      "languages/ovemo-backups-bg_BG.mo" : "bb6da81bc6a925182534aac4ce333a93d7c7586c2c60cd38c9b01b5e815ff284",
+      "ovemo-backups.php" : "dee4ed1c9ce4d39f7b1fe4cb8e9ed6b6b205ec41a3ef497bb8a14379d231d078"
+   },
+   "version" : "0.2.1"
+}
