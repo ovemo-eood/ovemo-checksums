@@ -1,0 +1,23 @@
+{
+   "files" : {
+      "includes/.htaccess" : "9aee96d9eb52ad90f5ff21ee05a979eb1889ee864671d46ba9f86cd68822e2a1",
+      "includes/class-ovemo-backups-admin.php" : "cd78daa8851d4c34651336f7c6f003ef362642bd3cd1c512035e4fd209e58f77",
+      "includes/class-ovemo-backups-check.php" : "2d907c84b332ef9d57c652cde720f23617a2f486dacf0232d8801a6baed88872",
+      "includes/class-ovemo-backups-copies.php" : "a0a4fcf0bc353d3ce53db4d9488a6063f07bfd21c7d2ab3bfa29b359a9902bdd",
+      "includes/class-ovemo-backups-download.php" : "3baa600022fd4b533a1d9ec0641e3033bb64be712ac88b53e24558e6a32d27bd",
+      "includes/class-ovemo-backups-dump.php" : "9c18b83f635881dcbd7aeacab3aff52cae713243bacf3e5b74a56689f21027fb",
+      "includes/class-ovemo-backups-restore.php" : "066cfd4eaf96c893e6077fc9d6ef0af1b9efd0a349887b7ddae55fae4408fc95",
+      "includes/class-ovemo-backups-signals.php" : "a6c8ea83fe3fa51f874fd9317bab935a8f6f698a608c83fd6b0c84eec5ba34c9",
+      "includes/class-ovemo-backups-space.php" : "9e0097ad7deb3f7591e99424c4ab8964936bad6310a8a2a0e33cdaf99571acc2",
+      "includes/class-ovemo-backups-store.php" : "afc918154a0eb31ceb733b8d41d15dd81e5c4ac7aef2318fffa8f5004428e5f6",
+      "includes/class-ovemo-backups-update.php" : "2a254dea938a925be83029a50264acb0e12c461f405ef42ad479be3232c18e57",
+      "includes/class-ovemo-backups.php" : "80cc67565d79c75a65abbc6670180e5e2ade1ac4a38c1ebed5be85201b9ee37b",
+      "includes/index.php" : "bd48c24ce4500e60d2524571756787283f0d3fbfa50b116331309c09773f0cd1",
+      "index.php" : "bd48c24ce4500e60d2524571756787283f0d3fbfa50b116331309c09773f0cd1",
+      "languages/.htaccess" : "9aee96d9eb52ad90f5ff21ee05a979eb1889ee864671d46ba9f86cd68822e2a1",
+      "languages/index.php" : "bd48c24ce4500e60d2524571756787283f0d3fbfa50b116331309c09773f0cd1",
+      "languages/ovemo-backups-bg_BG.mo" : "b31224046b764fbd34ed85feef9c1ed5bc5ec7454051ea484a999d52c21f1a21",
+      "ovemo-backups.php" : "61258747f0890bec2ccc3d6e8ea0179d01f1e497eb13781452f3705a31f168d0"
+   },
+   "version" : "0.5.1"
+}
