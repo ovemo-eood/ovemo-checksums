@@ -1,0 +1,24 @@
+{
+   "files" : {
+      "includes/.htaccess" : "9aee96d9eb52ad90f5ff21ee05a979eb1889ee864671d46ba9f86cd68822e2a1",
+      "includes/class-ovemo-invoices-admin-documents.php" : "164e1ed1ea70e5717c5b4f6de649098fe8b46e242c420414e479deb219d25c06",
+      "includes/class-ovemo-invoices-admin-reports.php" : "cedc08a767768e2513edcebda7d003a5000f3c082721b02b826c2d309e75ae2d",
+      "includes/class-ovemo-invoices-admin-settings.php" : "d200ce81f3a628948bc16d9679b39d31c2221f1375a6dc18f050f8ce77b86b2f",
+      "includes/class-ovemo-invoices-admin.php" : "7e0d8a69211570cd1aa59d95db47e1e36c58c1cf2db70300f808bc244966b9ee",
+      "includes/class-ovemo-invoices-company.php" : "68cff123c6a03ddd699912b565cc276edc60e58d92eed80f8aff9b269de9e9b2",
+      "includes/class-ovemo-invoices-documents.php" : "226cbabb1a12b3f855bd5f9612045d59b77d7baa1418610b14797012c91b984c",
+      "includes/class-ovemo-invoices-page.php" : "dd6695562c46d3f5cb2f2aa3e39f73f52cd20f1b9ce77790953b134fa817c4ec",
+      "includes/class-ovemo-invoices-reports.php" : "17c3f5fcc737bbaec9137c99611f579b2e932af0ffb12eeab77220d9e71c6de2",
+      "includes/class-ovemo-invoices-sums.php" : "8fb1e94243472c7864961bd7527fdbe75c54db4d0b2ad34989b543437f8b2176",
+      "includes/class-ovemo-invoices-upgrade.php" : "7003fd8e105d58587800dcf7e96cd9c1f5a693101eb274b672935c70be04f8d9",
+      "includes/class-ovemo-invoices-words.php" : "6953aa6350cd60ed7b7fb17311723d8c55c9f2ca4dc2ebc963713a210a1b5bc3",
+      "includes/class-ovemo-invoices.php" : "b4f2456352c9cff4541f9afc442cbce680de19e8e17bd1b6713eaa0693f85ae4",
+      "includes/index.php" : "bd48c24ce4500e60d2524571756787283f0d3fbfa50b116331309c09773f0cd1",
+      "index.php" : "bd48c24ce4500e60d2524571756787283f0d3fbfa50b116331309c09773f0cd1",
+      "languages/.htaccess" : "9aee96d9eb52ad90f5ff21ee05a979eb1889ee864671d46ba9f86cd68822e2a1",
+      "languages/index.php" : "bd48c24ce4500e60d2524571756787283f0d3fbfa50b116331309c09773f0cd1",
+      "languages/ovemo-invoices-bg_BG.mo" : "ad1cc9162948e66dd6232d2196b5d500c82a25fddbe592c2c8dc90f8ce2a19af",
+      "ovemo-invoices.php" : "12a8be5875225740560a4d6278113b7c3521dfde7f64aebc3f25027eaa4c8459"
+   },
+   "version" : "1.7.3"
+}
