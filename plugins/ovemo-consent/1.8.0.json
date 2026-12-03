@@ -1,0 +1,32 @@
+{
+   "files" : {
+      "assets/.htaccess" : "b7b1aed5004a2099e3e3549b0f41d50854844951f38098c4c220dce52e578108",
+      "assets/css/front.css" : "21a6d1875e2ba6c5ef93f82630c119e95401d59a43798a1b9b3bb6ec54b9d7c0",
+      "assets/css/index.php" : "bd48c24ce4500e60d2524571756787283f0d3fbfa50b116331309c09773f0cd1",
+      "assets/index.php" : "bd48c24ce4500e60d2524571756787283f0d3fbfa50b116331309c09773f0cd1",
+      "assets/js/admin.js" : "2df8e0e01dae2832ff6ec9a3f7708e067466e53686dca65f02be746fd6151e05",
+      "assets/js/front.js" : "3e3e73229995500c1e1ee9560e27211bb3f6667c381bab1acdde983a1f93d170",
+      "assets/js/index.php" : "bd48c24ce4500e60d2524571756787283f0d3fbfa50b116331309c09773f0cd1",
+      "assets/js/inspector.js" : "b2123e7eee7c71888e09ab82943dc454cf685ca32c8d2a4ce5cf7da068cfee0c",
+      "includes/.htaccess" : "9aee96d9eb52ad90f5ff21ee05a979eb1889ee864671d46ba9f86cd68822e2a1",
+      "includes/class-ovemo-consent-admin.php" : "c892e0edde3be0e8ad7ed98429692c94f4869055dd8aa040864cbd059d374442",
+      "includes/class-ovemo-consent-blocker.php" : "ad883c5de5b82a9da40f1d1027d39c6c286ce65ef3ec0d78cdad05190bb69a06",
+      "includes/class-ovemo-consent-front.php" : "63ec42fb5b51c0f386a42ca4b610ecd7d3920ee83267866e0cf201030e5369e6",
+      "includes/class-ovemo-consent-log.php" : "d1b3cfb65c96e1966e8dd69ece888e64939acb08cb69fc2d1fb2e8b7e93916bd",
+      "includes/class-ovemo-consent-rest.php" : "548cbb55b0595cc40a8f9adad8413b3c66edf6a318bf13f13626a5ee788b18cf",
+      "includes/class-ovemo-consent-scan.php" : "ebd5e0d9fc6bbb03f467e983af22a43a74094ffe53a55c989fbdb5679d2d58f1",
+      "includes/class-ovemo-consent-services.php" : "3324119370606daa39cfd1b88763be3f5fa1cd9ffeb1d55a8af2180aabb6d360",
+      "includes/class-ovemo-consent-texts.php" : "345132f446b3b83b05e3fe4c1301f1f7d65c096b2080a0ee4c032f10e25a1ca7",
+      "includes/class-ovemo-consent-upgrade.php" : "2a8dd8b83d9c2e1ae4798181d8c019d213dfa9413a01651c1eb7d9de8475eec7",
+      "includes/class-ovemo-consent-values.php" : "90e2df001233e87455a09572330db562c2b994c08a9857b03bf37635eb44482a",
+      "includes/class-ovemo-consent.php" : "a22d594f41f8d22d64c55370d3b77c241a6daceca99a7d7d241f55310ee25e4b",
+      "includes/index.php" : "bd48c24ce4500e60d2524571756787283f0d3fbfa50b116331309c09773f0cd1",
+      "index.php" : "bd48c24ce4500e60d2524571756787283f0d3fbfa50b116331309c09773f0cd1",
+      "languages/.htaccess" : "9aee96d9eb52ad90f5ff21ee05a979eb1889ee864671d46ba9f86cd68822e2a1",
+      "languages/index.php" : "bd48c24ce4500e60d2524571756787283f0d3fbfa50b116331309c09773f0cd1",
+      "languages/ovemo-consent-bg_BG.mo" : "e9b115174e5e4689f0c9c0c54cba05c0524974916c6e5f65dba5483ec63bba08",
+      "ovemo-consent.php" : "ec6dfed0f3964eadfd5e2e574fc05e6e8c43ac6508781589c66a8f3bc67b6dfa",
+      "uninstall.php" : "b15d50c991fc06b1004a5cf15bbff2fe5cadaea2973716537384bb0d49af8880"
+   },
+   "version" : "1.8.0"
+}
