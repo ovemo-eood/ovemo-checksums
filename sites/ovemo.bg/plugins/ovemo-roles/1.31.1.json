@@ -1,0 +1,24 @@
+{
+   "files" : {
+      "assets/.htaccess" : "b7b1aed5004a2099e3e3549b0f41d50854844951f38098c4c220dce52e578108",
+      "assets/index.php" : "bd48c24ce4500e60d2524571756787283f0d3fbfa50b116331309c09773f0cd1",
+      "assets/js/admin.js" : "73afe9fbfdc6f481a510106153ec87f9f5aa054c80aac0fa66b77fef1828f299",
+      "assets/js/index.php" : "bd48c24ce4500e60d2524571756787283f0d3fbfa50b116331309c09773f0cd1",
+      "assets/js/settings-lock.js" : "03da358e1076e89c83bbcc9130f899356e83593dcedbe85a1dae0d1ee1aa721a",
+      "includes/.htaccess" : "9aee96d9eb52ad90f5ff21ee05a979eb1889ee864671d46ba9f86cd68822e2a1",
+      "includes/class-ovemo-roles-admin.php" : "817464a609b9e9c631d5f59735226dcf3b5d01ecf1b5527f729f1bb83d26964b",
+      "includes/class-ovemo-roles-dashboard.php" : "48cebb82380b155e1df8ea75617126f4b912678215e1fa3cef10fe4402841e2e",
+      "includes/class-ovemo-roles-guard.php" : "b3c796201ecdbbc904cd2fdf08e3918be6c21e573720088923329c90725babf0",
+      "includes/class-ovemo-roles-log.php" : "e3ebe2357ee99df6b97ce878d3f54b7a5bdcae4b7f237eb5662142a28e053a7b",
+      "includes/class-ovemo-roles-screens.php" : "f1269b72302b18d6e102d6c05bab1f00fb42a441bdb0a75bf49688c713d2ca15",
+      "includes/class-ovemo-roles.php" : "755a535d0edae76a68275c95b491678b2dfc18f09bc3a1fd633c379164e7be52",
+      "includes/index.php" : "bd48c24ce4500e60d2524571756787283f0d3fbfa50b116331309c09773f0cd1",
+      "index.php" : "bd48c24ce4500e60d2524571756787283f0d3fbfa50b116331309c09773f0cd1",
+      "languages/.htaccess" : "9aee96d9eb52ad90f5ff21ee05a979eb1889ee864671d46ba9f86cd68822e2a1",
+      "languages/index.php" : "bd48c24ce4500e60d2524571756787283f0d3fbfa50b116331309c09773f0cd1",
+      "languages/ovemo-roles-bg_BG.mo" : "101bc1110b5dd820e7b84a94ead3dcd11885ab74747724350ec02aace6635651",
+      "ovemo-roles.php" : "37888d1e9d9a58bba41c74852586cf5ab84eefda7c7b42ef503b18f0ecc6021a",
+      "uninstall.php" : "9dcf0217c59efd2599028100ccc5dd3972af4d43f0ba4afc9087264db1f75af6"
+   },
+   "version" : "1.31.1"
+}
