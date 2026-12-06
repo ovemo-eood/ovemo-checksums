@@ -1,0 +1,24 @@
+{
+   "files" : {
+      "assets/.htaccess" : "b7b1aed5004a2099e3e3549b0f41d50854844951f38098c4c220dce52e578108",
+      "assets/index.php" : "bd48c24ce4500e60d2524571756787283f0d3fbfa50b116331309c09773f0cd1",
+      "assets/js/example.js" : "7fe066b11f216c52c2e1c8c1bee7d063c4a2d272458d76a479ed652988990564",
+      "assets/js/index.php" : "bd48c24ce4500e60d2524571756787283f0d3fbfa50b116331309c09773f0cd1",
+      "data/.htaccess" : "9aee96d9eb52ad90f5ff21ee05a979eb1889ee864671d46ba9f86cd68822e2a1",
+      "data/index.php" : "bd48c24ce4500e60d2524571756787283f0d3fbfa50b116331309c09773f0cd1",
+      "data/templates.json" : "baae7c05cb4f669596b92d09fb3c29ab0e82a90657c31186e663cf211aa27f07",
+      "includes/.htaccess" : "9aee96d9eb52ad90f5ff21ee05a979eb1889ee864671d46ba9f86cd68822e2a1",
+      "includes/class-ovemo-messages-log.php" : "1aaf551da98402f23f8204ca231c009a78cff1657985e11b58da678530852717",
+      "includes/class-ovemo-messages-screen.php" : "dddd0a553fedfe8ae6802a0110dc544aaba76ba3b431dcbe1d31ec2a66f2494d",
+      "includes/class-ovemo-messages-store.php" : "2e2e15792fa04ef95b0f910eb862103b3fc172c40089409a8db63d98eccbc98e",
+      "includes/class-ovemo-messages-unsubscribe.php" : "7474cea992e9085a59aadbb2206980210c124ad03e2b40dd5194e47651be3b25",
+      "includes/class-ovemo-messages.php" : "234eea1ecf5e73a01d392b2f8387722095075d64ba93d815acc7a78f9bfbc117",
+      "includes/index.php" : "bd48c24ce4500e60d2524571756787283f0d3fbfa50b116331309c09773f0cd1",
+      "index.php" : "bd48c24ce4500e60d2524571756787283f0d3fbfa50b116331309c09773f0cd1",
+      "languages/.htaccess" : "9aee96d9eb52ad90f5ff21ee05a979eb1889ee864671d46ba9f86cd68822e2a1",
+      "languages/index.php" : "bd48c24ce4500e60d2524571756787283f0d3fbfa50b116331309c09773f0cd1",
+      "languages/ovemo-messages-bg_BG.mo" : "87830a033dd4f0cbc3cb7f5fc1f425cf53e41c176154afb310cb426cadc28bdf",
+      "ovemo-messages.php" : "283fff87ea6cc9f2db4776ca95b009902c7a7bc514b45cb6311a587b193936af"
+   },
+   "version" : "1.13.1"
+}
