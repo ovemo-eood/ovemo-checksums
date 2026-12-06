@@ -1,0 +1,15 @@
+{
+   "files" : {
+      "includes/.htaccess" : "9aee96d9eb52ad90f5ff21ee05a979eb1889ee864671d46ba9f86cd68822e2a1",
+      "includes/class-ovemo-log-admin.php" : "69efee290aae721bf5b2e3617d7b75398083fe148c3b6cf5f89b3fef74cde82f",
+      "includes/class-ovemo-log-seen.php" : "c947b73f5be404fde07266de1b38e70e02e71653cb00bd527c0170808308af37",
+      "includes/class-ovemo-log.php" : "14f85ae8fed7796bc10bb3cb1452bb4b6ce275217b44538fa857ef2c42caa952",
+      "includes/index.php" : "bd48c24ce4500e60d2524571756787283f0d3fbfa50b116331309c09773f0cd1",
+      "index.php" : "bd48c24ce4500e60d2524571756787283f0d3fbfa50b116331309c09773f0cd1",
+      "languages/.htaccess" : "9aee96d9eb52ad90f5ff21ee05a979eb1889ee864671d46ba9f86cd68822e2a1",
+      "languages/index.php" : "bd48c24ce4500e60d2524571756787283f0d3fbfa50b116331309c09773f0cd1",
+      "languages/ovemo-log-bg_BG.mo" : "a5aa1f084bf4fe3241ffe1a8c34f73846795813a7b609b483ecf131d43f7d763",
+      "ovemo-log.php" : "3fc03413c50b580aea78a0d5036c7f340d20b69a3723cf662268b11db171944c"
+   },
+   "version" : "1.2.3"
+}
