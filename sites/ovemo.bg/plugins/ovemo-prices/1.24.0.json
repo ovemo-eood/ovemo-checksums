@@ -1,0 +1,33 @@
+{
+   "files" : {
+      "assets/.htaccess" : "b7b1aed5004a2099e3e3549b0f41d50854844951f38098c4c220dce52e578108",
+      "assets/index.php" : "bd48c24ce4500e60d2524571756787283f0d3fbfa50b116331309c09773f0cd1",
+      "assets/js/index.php" : "bd48c24ce4500e60d2524571756787283f0d3fbfa50b116331309c09773f0cd1",
+      "assets/js/lists.js" : "57bad5fe7cc315870fe4b3946be01d1bba4245d86a03b2a6fa186be879cd4906",
+      "assets/js/promotion-block.js" : "e6a0656af4053975e65670b81444f4493ddcfd8244f11545caa5751ea51ca61d",
+      "assets/js/promotion.js" : "ded7b99906d45c4b187c351f4fe2369d9c18e390c94c44b1b22078d16492863f",
+      "assets/js/promotions.js" : "bd056b3549273ba83e1f419cb007494c8cb340ca3bcfe7a876acc34ffd1a7a0d",
+      "blocks/.htaccess" : "9aee96d9eb52ad90f5ff21ee05a979eb1889ee864671d46ba9f86cd68822e2a1",
+      "blocks/index.php" : "bd48c24ce4500e60d2524571756787283f0d3fbfa50b116331309c09773f0cd1",
+      "blocks/promotion/block.json" : "a2e5920ca26281c0433da9af2dfc02059478c9e5b4b13d89afd3f16cf26a0887",
+      "blocks/promotion/index.php" : "bd48c24ce4500e60d2524571756787283f0d3fbfa50b116331309c09773f0cd1",
+      "includes/.htaccess" : "9aee96d9eb52ad90f5ff21ee05a979eb1889ee864671d46ba9f86cd68822e2a1",
+      "includes/class-ovemo-prices-admin-extras.php" : "7a525580b4b115971d1f2a34365ccf00e3ee22aa4c440a041485660c4a4e337d",
+      "includes/class-ovemo-prices-admin-groups.php" : "e118c702562cc4e42ac95ec5e06eec1367a460282a6fa6e989d9565ec36d1a71",
+      "includes/class-ovemo-prices-admin-lists.php" : "349739b5d186f0e482d63c5d3cdf43619ef892e8e29f8c2a94e50b2db335e2d2",
+      "includes/class-ovemo-prices-admin-promotions.php" : "3d2908f1cbbdd71d6af6e66a2e459fcebab47c8d4df1cb40c38e2fa7af25cfea",
+      "includes/class-ovemo-prices-admin-properties.php" : "31fac92f16b60c156497814cf570ead26d4cfc4350f5152ffbcb1dc84bd90a23",
+      "includes/class-ovemo-prices-admin-settings.php" : "a993dc8256741b56555340ad43529b8dd4e02b1f0c8f7d3c419959a17a083a71",
+      "includes/class-ovemo-prices-admin.php" : "18cfebbfc326e2d61f7aa01504ecfb3a35aa8f7fc5f1d57f41a2ea4001538abf",
+      "includes/class-ovemo-prices-block.php" : "5567c6d18a021b28b8f3003f18c45b9539a3f86269cad42f56ac639145d7bb10",
+      "includes/class-ovemo-prices-shortcode.php" : "b554897713602ca75ba15df430b2ddaa04007e9ec9ac87b5e7d25543be68197d",
+      "includes/class-ovemo-prices.php" : "856002d2b222ef96abf9931a90a18c6aaff91b383eae56697e2e97d7e623deaf",
+      "includes/index.php" : "bd48c24ce4500e60d2524571756787283f0d3fbfa50b116331309c09773f0cd1",
+      "index.php" : "bd48c24ce4500e60d2524571756787283f0d3fbfa50b116331309c09773f0cd1",
+      "languages/.htaccess" : "9aee96d9eb52ad90f5ff21ee05a979eb1889ee864671d46ba9f86cd68822e2a1",
+      "languages/index.php" : "bd48c24ce4500e60d2524571756787283f0d3fbfa50b116331309c09773f0cd1",
+      "languages/ovemo-prices-bg_BG.mo" : "58497a715a11f0cad123a704ea1cab52ec863076deea3aa24cc48b45d50030de",
+      "ovemo-prices.php" : "11ccc7e4fca43f30f199615e9bea22e311122d8a76786798ef29185ed32dc14c"
+   },
+   "version" : "1.24.0"
+}
