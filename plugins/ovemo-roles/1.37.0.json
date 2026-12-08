@@ -1,0 +1,26 @@
+{
+   "files" : {
+      "assets/.htaccess" : "b7b1aed5004a2099e3e3549b0f41d50854844951f38098c4c220dce52e578108",
+      "assets/index.php" : "bd48c24ce4500e60d2524571756787283f0d3fbfa50b116331309c09773f0cd1",
+      "assets/js/admin.js" : "486b0d050a9dbb09a39479b99c4aa4579c7cde8393ed83859860bc957674ba6a",
+      "assets/js/index.php" : "bd48c24ce4500e60d2524571756787283f0d3fbfa50b116331309c09773f0cd1",
+      "assets/js/settings-lock.js" : "a92d46a36f83acc577c1c57c22c53eab40ce1bf71702634494df5aff239bb060",
+      "includes/.htaccess" : "9aee96d9eb52ad90f5ff21ee05a979eb1889ee864671d46ba9f86cd68822e2a1",
+      "includes/class-ovemo-roles-admin.php" : "360d6cf889003eb8c6fb84f20ee53056b58bf4da785251ad3ceeb196b9848cb0",
+      "includes/class-ovemo-roles-dashboard.php" : "c98ea450a7dbc03df3c3974103f130e8114186964d2bc4880de3ab68facbf775",
+      "includes/class-ovemo-roles-extras.php" : "0f0e873f2ff16d950a14c193a4edbae8399dd8a8dbd1991a840a018bbc8f15d4",
+      "includes/class-ovemo-roles-guard.php" : "a9fd2da170ed6a53b20a6d99f7f1eded838ec82f2b3b02bf353033daa98c5127",
+      "includes/class-ovemo-roles-log.php" : "eb482777fd17f17b0f064a41918e5e79bfba9ed6a743e8f6f74d4297b8050967",
+      "includes/class-ovemo-roles-site.php" : "c6e48192423d226cbfbcb2d53ee735978cc045c908a5a1412125f4fd6af6c585",
+      "includes/class-ovemo-roles-subscription.php" : "f0212b5076a90323918eb442e430630e18bcad4a913fc443a753665974868cb7",
+      "includes/class-ovemo-roles.php" : "8cb1bfd8ca42161090154a1b52ba020e241790c364bb99ba800c66488c69efbc",
+      "includes/index.php" : "bd48c24ce4500e60d2524571756787283f0d3fbfa50b116331309c09773f0cd1",
+      "index.php" : "bd48c24ce4500e60d2524571756787283f0d3fbfa50b116331309c09773f0cd1",
+      "languages/.htaccess" : "9aee96d9eb52ad90f5ff21ee05a979eb1889ee864671d46ba9f86cd68822e2a1",
+      "languages/index.php" : "bd48c24ce4500e60d2524571756787283f0d3fbfa50b116331309c09773f0cd1",
+      "languages/ovemo-roles-bg_BG.mo" : "f447e6e4dd0771020e35e5003bf0e03c128c71749280d8845fe3da94a3eaf63c",
+      "ovemo-roles.php" : "dea57e5c284ece737020dee344eb762802c4831b3b99aea89ad432c5c481eebc",
+      "uninstall.php" : "b29dac33b01cef0c98969dd29eeb9a3194b497a8d5ae69d25785387c4819e657"
+   },
+   "version" : "1.37.0"
+}
