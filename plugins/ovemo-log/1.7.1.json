@@ -1,0 +1,16 @@
+{
+   "files" : {
+      "includes/.htaccess" : "9aee96d9eb52ad90f5ff21ee05a979eb1889ee864671d46ba9f86cd68822e2a1",
+      "includes/class-ovemo-log-admin.php" : "9a571c4d215e6f7fc05c8522b869febf4200a4ba6ecce584bd9456bc95359bda",
+      "includes/class-ovemo-log-seen.php" : "cea69e10e6bea00110c2bd03d4bfec6e3bc0b69861c87df930c3f53dbf2c42f0",
+      "includes/class-ovemo-log-terms.php" : "416c6258a29e513151bc98d79ae9791d7e4eee31390cd4b4f9071d7787e6ac01",
+      "includes/class-ovemo-log.php" : "322c8b1799ca6e6e13244b86d5089bab03aece9abf4f40dd0725918295b052f2",
+      "includes/index.php" : "bd48c24ce4500e60d2524571756787283f0d3fbfa50b116331309c09773f0cd1",
+      "index.php" : "bd48c24ce4500e60d2524571756787283f0d3fbfa50b116331309c09773f0cd1",
+      "languages/.htaccess" : "9aee96d9eb52ad90f5ff21ee05a979eb1889ee864671d46ba9f86cd68822e2a1",
+      "languages/index.php" : "bd48c24ce4500e60d2524571756787283f0d3fbfa50b116331309c09773f0cd1",
+      "languages/ovemo-log-bg_BG.mo" : "8a15a0d256526379ff1a7a04eb6249598cf7752c07ee2f4b9221b79c46cc91cd",
+      "ovemo-log.php" : "5587afeaf3573c108fdc9424eef5558befbdb82594668884c36156ca0c760229"
+   },
+   "version" : "1.7.1"
+}
